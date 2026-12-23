@@ -1,0 +1,41 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Database & Local Uploads
+*.db
+*.db-journal
+*.sqlite3
+backend/uploads/avatars/*
+backend/uploads/receipts/*
+backend/uploads/attachments/*
+backend/uploads/reports/*
+!backend/uploads/**/.gitkeep
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+.vite/
+*.log
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
